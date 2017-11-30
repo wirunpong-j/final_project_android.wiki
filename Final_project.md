@@ -35,21 +35,38 @@
 
 - **Discover Anime :** หน้าที่รวบรวมและแสดงอนิเมะญี่ปุ่นทั้งหมด โดยจะแบ่งเป็น ฤดูกาล (Season) ได้แก่ Winter, Spring, Summer และ Fall โดยเมื่อเลือกดูข้อมูลของอนิเมะแต่ละเรื่อง
 
-<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/6.png" width="300"><br><br>
+<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/6.png" width="300"><br>
+
+- **Anime Overview :** หน้าที่แสดงรายละเอียดของอนิเมะแต่ละเรื่อง ตามที่ User เลือกดู โดยจะแบ่งเป็นหน้าย่อย ๆ ได้อีก 4 หน้า คือ
+  - Info : หน้าที่แสดงรายละเอียดของอนิเมะ เช่น ชื่อเรื่อง, เรื่องย่อ, ประเภท, จำนวนตอน, ฉายวันที่ ฯลฯ เป็นต้น
+  - Stats : หน้าที่แสดง Website ที่เกี่ยวข้องกับ Anime เรื่องนั้น ๆ และแสดงจำนวนที่สมาชิก ทำการ Add to My Anime List ไว้
+  - Extras : หน้าที่แสดงชื่อตัวละคร และผู้สร้างที่อยู่ใน Anime เรื่องนั้น ๆ
+  - Reviews : หน้าที่แสดง Reviews ของสมาชิกที่ได้ดูเรื่องนี้ ไม่ว่าจะเป็น Reviews เชิงบวกหรือเชิงลบ
 
 <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/7.png" width="300"> <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/8.png" width="300"><br>
-
 <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/9.png" width="300"> <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/10.png" width="300"><br>
+
+- **ADD/EDIT My Anime List :** หน้าที่ เพิ่ม แก้ไข ลบ Anime ที่อยู่ใน My Anime List โดยระบบจะเก็บ สถานะของ Anime, ตอนที่ดู, คะแนนโดยรวม และ Notes เป็นต้น
 
 <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/11.png" width="300"> <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/15.png" width="300"><br>
 
+- **ADD Review :** หน้าที่ เพิ่ม Review ให้กับ Anime ที่สนใจ โดยการคะแนน (ดาว) และใส่ข้อความที่ต้องการจะ Review
+
 <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/12.png" width="300"><br>
+
+- **Share Anime :** หน้าที่ทำการ Share Anime ไปยัง Application อื่น ๆ
 
 <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/13.png" width="300"><br>
 
+- **My Anime List :** หน้าที่ทำการแสดง Anime ทั้งหมดที่ User ทำการ Add ไว้ โดยจะแบ่งเป็น 4 ประเภทคือ Plan to Watch (วางแผนจะดู), Watching (กำลังดู), Completed (ดูเสร็จแล้ว) และ เลิกดู (Dropped)  โดยจะแสดงข้อมูลแบบคร่าว ๆ เช่น ชื่อเรื่อง, ตอนที่กำลังดู และคะแนน เป็นต้น
+
 <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/14.png" width="300"><br>
 
+- **Anime Review :** หน้าที่รวมข้อมูลการ Review ของทุก User ที่ทำการ Review ไว้ เมื่อกดที่ Read more จะทำการแสดง Review ของ Review นั้น ๆ โดยละเอียด
+
 <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/16.png" width="300"> <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/17.png" width="300"><br>
+
+- **Anime Search :** ช่องที่ไว้สำหรับการค้นหา หา Anime ที่สนใจ และแสดง Anime ทั้งหมด ที่ใกล้เคียงกับคำค้นหา
 
 <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/18.png" width="300"> <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/19.png" width="300">
 
