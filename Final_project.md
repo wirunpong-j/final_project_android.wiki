@@ -470,4 +470,4 @@ private void handleFacebookAccessToken(AccessToken token) {
 
 ## APK
 
-**>>> https://goo.gl/9xPGQT <<<**
+**>>> https://goo.gl/Di843x <<<**
