@@ -17,18 +17,25 @@
 
 
 ### Layout
+- **Welcome :** หน้าแรกที่เข้ามาจะเป็นหน้า Login ต้องใช้ Facebook Account แต่ถ้า Login ไว้แล้วจะเด้งไปหน้า Home
 
 <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/1.png" width="300"><br>
 
-<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/2.png" width="300"><br>
-
-<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/3.png" width="300"><br>
-
-<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/4.png" width="300"><br>
+- **Navigation Bar :** แสดง Menu และข้อมูลส่วนตัวของ User
 
 <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/5.png" width="300"><br>
 
+- **Home :** หน้าหลักของ Application จะเป็นหน้าที่รวบรวม Status (Feed) ของสมาชิก AniDesu ทั้งหมดที่ทำการ Post ไว้ โดยในหน้า Home นั้นจะประกอบไปด้วยหน้าย่อย ๆ ได้อีก 2 หน้า คือ
+
+<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/3.png" width="300"><br>
+
+  1.) Create Post : หน้าที่ไว้ให้สำหรับสมาชิกต้องการจะ Post Status <br>
+<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/4.png" width="300"><br>
+  2.) Comment this post : หน้าที่ไว้เมื่อสมาชิกต้องการจะแสดงความคิดเห็น (Comment) ของ Post ที่สนใจ<br>
 <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/6.png" width="300"><br>
+
+
+
 
 <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/7.png" width="300"> <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/8.png" width="300"><br>
 
@@ -42,7 +49,9 @@
 
 <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/14.png" width="300"><br>
 
-<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/16.png" width="300"> <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/17.png" width="300">
+<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/16.png" width="300"> <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/17.png" width="300"><br>
+
+<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/18.png" width="300"> <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/19.png" width="300">
 
 ## APIs
 
