@@ -365,14 +365,35 @@ Path:
 
 ## Testing
 
-### UI Testing
+### Unit Testing
 
-<Loading…….>
+#### FormatCustomManagerTest
 
-### UNIT Testing
+คือ Class ที่ Check ว่ามี Case ใดบ้างที่ใส่ค่ามาแล้วพอแปลงค่า จะถูกต้องหรือไม่
 
-<Loading…….>
+- **Case 1 - parseNullToNATextCompleted :** Check ว่า เมื่อกรอก String ที่เป็น null เข้าไป เช่น
 
+  **input :** null จะต้อง **return :** "N/A"
+
+- **Case 2 - parseNullToNATextCompleted :** Check ว่า เมื่อกรอก String ที่เป็น String ธรรมดาเข้าไป เช่น
+
+  **input :** "Bell" จะต้อง **return :** "Bell"
+
+- **Case 3 - parseIntToDateCompleted :** Check ว่า Integer ที่รับเข้ามาจะต้องแปลงเป็น String ของวันที่ ตาม Pattern ได้ เช่น
+
+  **input :** 20171001 จะต้อง **return :** "01 Oct 2017"
+
+- **Case 4 - parseIntToDateFailed :** Check ว่า Integer ที่รับเข้ามานั้นจะต้องไม่สามารถแปลงเป็น String ของวันที่ตาม Pattern ได้ เช่น
+
+  **input :** 0223 จะต้อง **return :**  "N/A"
+
+- **Case 5 - parseStringToFirebaseDatetimeCompleted :** Check ว่า String ที่รับเข้ามาเพื่อจะแปลงเป็นรูปแบบวันที่ของ Firebase นั้นตรงตาม Pattern
+
+  **input :** "2017-10-07-22-33" จะต้อง **return :**  "07 Oct 2017 - 22:33"
+
+- **Case 6 - parseStringToFirebaseDatetimeFailed :** Check ว่า String ที่รับเข้ามาเพื่อจะแปลงเป็นรูปแบบวันที่ของ Firebase นั้น ไม่ตรงตาม Pattern
+
+  **input :** "2017-aasd" จะต้อง **return :**  "N/A"
 
 
 ## APK
