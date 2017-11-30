@@ -84,7 +84,7 @@ https://anilist.co/api/
 
 #### Access Token
 
-<Loading…….>
+ขอ Access Token จาก Anilist APIs เพื่อจะสามารถดึงข้อมูลมาใช้ได้
 
 ##### Request example :
 
@@ -112,7 +112,7 @@ client_secret : "L5gVawdnzKUYaABC2saoXZRq0rz"
 
 #### Browse Anime
 
-<Loading…….>
+เรียกข้อมูล Anime ทั้งหมดที่มีอยู่ใน AniList APIs โดยจะได้ Model แบบย่อมา
 
 ##### Request Example : 
 
@@ -186,7 +186,7 @@ airing_Data	: true
 
 #### Fetch Anime Data
 
-<Loading…….>
+เรียกข้อมูลของแต่ละ Anime โดยจะได้ Model แบบละเอียดมา
 
 ##### Request example : 
 
@@ -247,7 +247,7 @@ Path:
 
 #### Anime Search
 
-<Loading…….>
+ค้นหา Anime ที่ต้องการด้วยการใส่ชื่อหรือคำค้นหาต่าง ๆ
 
 ##### Request example : 
 
