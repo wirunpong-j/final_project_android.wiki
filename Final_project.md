@@ -12,7 +12,7 @@
 
 ### Theme
 
-<Loading…….>
+UI ของ Application ออกแบบตาม Material Design ของ Android ซึ่งใช้ความเรียบง่าย โดยใน Application จะใช้สีดำเป็นสีหลัก
 
 
 
@@ -344,10 +344,82 @@ Path:
 ]
 ```
 
+### Facebook Login API
 
-### Firebase API
+ใช้ในการ Login ด้วย Facebook Account และดึงข้อมูลของ User
 
-<Loading…….>
+```java
+mCallbackManager = CallbackManager.Factory.create();
+LoginButton fbLoginBtn = findViewById(R.id.login_button);
+fbLoginBtn.setReadPermissions("email", "public_profile");
+fbLoginBtn.registerCallback(mCallbackManager, new FacebookCallback<LoginResult>() {
+    @Override
+    public void onSuccess(LoginResult loginResult) {
+        showIndicatorView();
+        Log.d("Status : ", "facebook:onSuccess:" + loginResult);
+        handleFacebookAccessToken(loginResult.getAccessToken());
+    }
+
+    @Override
+    public void onCancel() {
+        Log.d("Status : ", "facebook:onCancel");
+    }
+
+    @Override
+    public void onError(FacebookException error) {
+        Log.d("Status : ", "facebook:onError", error);
+    }
+});
+```
+
+
+
+### Firebase
+
+ใช้ Firebase เป็น Backend ซึ่งจะคอยจัดการเกี่ยวกับระบบ Authentication และ การบันทึกข้อมูลลง Database
+
+
+
+- #### Authentication
+
+  ใช้ Firebase ในการสร้างและจัดการข้อมูลของ User
+
+```java
+private void handleFacebookAccessToken(AccessToken token) {
+    AuthCredential credential = FacebookAuthProvider.getCredential(token.getToken());
+    this.mAuth.signInWithCredential(credential)
+            .addOnCompleteListener(this, new OnCompleteListener<AuthResult>() {
+                @Override
+                public void onComplete(@NonNull Task<AuthResult> task) {
+                    if (task.isSuccessful()) {
+                       // Sign in success, update UI with the signed-in user's information
+                        Log.d("Status : ", "signInWithCredential:success");
+                        FirebaseUser user = mAuth.getCurrentUser();
+
+                        AnotherUser anotherUser = new AnotherUser();
+                        anotherUser.setUid(user.getUid());
+                        anotherUser.setAbout("Welcome To AniDesu");
+                        anotherUser.setDisplay_name(user.getDisplayName());
+                        anotherUser.setEmail(user.getEmail());
+                        anotherUser.setImage_url_profile(user.getPhotoUrl().toString());
+
+                        accountService.setCurrentAccountListener(MainActivity.this);
+                        accountService.isCurrentAccount(anotherUser);
+
+                    } else {
+                        // If sign in fails, display a message to the user.
+                        Log.w("Status : ", "signInWithCredential:failure", 	
+                        task.getException());
+                    }
+                }
+            });
+}
+```
+
+- #### Realtime Database
+
+  ใช้ในการจัดการฐานข้อมูล เช่น การบันทึก แก้ไข ลบข้อมูลใน Database โดยใน Application จะทำการเก็บข้อมูลของ Posts, User, Series และ Reviews
+
 
 
 
