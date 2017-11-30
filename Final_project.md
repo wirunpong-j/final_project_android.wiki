@@ -8,8 +8,6 @@
 - สามารถทำการ Post Status, comment และ กด like ได้
 - สามารถค้นหาอนิเมะที่สนใจได้
 
-
-
 ## Design
 
 ### Theme
@@ -20,9 +18,31 @@
 
 ### Layout
 
-<Loading…….>
+<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/1.png" width="300"><br>
 
+<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/2.png" width="300"><br>
 
+<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/3.png" width="300"><br>
+
+<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/4.png" width="300"><br>
+
+<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/5.png" width="300"><br>
+
+<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/6.png" width="300"><br>
+
+<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/7.png" width="300"> <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/8.png" width="300"><br>
+
+<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/9.png" width="300"> <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/10.png" width="300"><br>
+
+<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/11.png" width="300"> <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/15.png" width="300"><br>
+
+<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/12.png" width="300"><br>
+
+<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/13.png" width="300"><br>
+
+<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/14.png" width="300"><br>
+
+<img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/16.png" width="300"> <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/17.png" width="300">
 
 ## APIs
 
