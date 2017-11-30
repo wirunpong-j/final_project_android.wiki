@@ -398,4 +398,4 @@ Path:
 
 ## APK
 
-<Loading…….>
+>>> https://goo.gl/9xPGQT <<<
