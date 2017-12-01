@@ -1,5 +1,8 @@
 # AniDesu
 
+ปล. ไม่สามารถลง App ลงใน Play Store ได้เนื่องจากชื่อ App ซ้ำกับ Brand ที่มีอยู่ เสียใจมากครับ
+
+
 ## Features
 
 - สามารถเข้าสู่ระบบโดยใช้ Facebook Account ได้
