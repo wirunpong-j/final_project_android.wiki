@@ -1,10 +1,16 @@
 # AniDesu
 
-## APK
+## Google Play + APK
 
+### Google Play
+ปล. ตอนนี้สามารถลงได้แล้วนะครับ (T^T กว่าจะลงได้ หลายรอบมาก) ตอนนี้ผมใช้ชื่อในการลงว่า AniDezu แทนนะครับ เนื่องจาก AniDesu ติด brand license ครับ เลยต้องลงชื่อนี้แทนครับ
+
+<a href="https://play.google.com/store/apps/details?id=com.bellkung.anidesu&hl=th"><img src="https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png" width="300"></a>
+
+### APK
 **>>> https://goo.gl/Di843x <<<**
 
-ปล. ไม่สามารถลง App ลงใน Play Store ได้เนื่องจากชื่อ App ซ้ำกับ Brand ที่มีอยู่ครับ T^T
+<strike>ปล. ไม่สามารถลง App ลงใน Play Store ได้เนื่องจากชื่อ App ซ้ำกับ Brand ที่มีอยู่ครับ T^T</strike>
 
 <img src="https://github.com/wirunpong-j/final_project_android/blob/master/wiki/image/21.png" width="1000"><br>
 
